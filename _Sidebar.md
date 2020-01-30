@@ -4,8 +4,8 @@
 * [Guides](Guides)
 * [FAQ](FAQ)
 * [Change Log](Change-Log)
-* Configuration File
+* [Configuration File](Configuration-File)
 * [Commands](Commands)
 ## Blocks & Items
-* Dakimakura
-* Daki Design
+* [Dakimakura](Dakimakura)
+* [Dakimakura Design](Dakimakura-Design)
