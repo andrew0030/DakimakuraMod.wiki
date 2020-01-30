@@ -11,7 +11,7 @@ The directory structure should look like this.
 		<your pack>
 			<your dakimakura>
 				front.png
-				back.png.
+				back.png
 ```
 If you are still confused about the formatting check the "Andrew's Vanilla Mobs" pack directory that comes with the mod.
 
