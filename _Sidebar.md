@@ -2,7 +2,7 @@
 ## General
 * [Home](Home)
 * [Guides](Guides)
-  * [[Guide] Adding Your Own Images]([Guide]-Adding-Your-Own-Images)
+  * [Adding Your Own Images]([Guide]-Adding-Your-Own-Images)
 * [FAQ](FAQ)
 * [Change Log](Change-Log)
 * [Configuration File](Configuration-File)
