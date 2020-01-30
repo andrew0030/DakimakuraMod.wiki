@@ -25,7 +25,7 @@ Fixed random client crash related to entity dakimakuras data watchers being set 
 
 
 ## Version 1.2
-#### All Versions --
+#### All Versions
 Added en_UD lang file. (The-Fireplace)
 Added ko_KR lang file, (_Hoppang_)
 Updated nl_NL lang file. (MikaPikaaa)
@@ -36,15 +36,14 @@ Fixed crash if the reload command is used when a client is downloading a dakimak
 
 
 ## Version 1.1
---------------------
-#### All Versions --
+#### All Versions
 Fixed daki design recycle recipe eating full stacks and only giving one output item.
 Fixed daki design apply recipe eating full stacks and only giving one output item.
 Updated updated "dakimakura-mod/readme.txt".
 Small code cleanups.
 Updated ru_RU lang file. ([\V/972])
 Updated zh_CN lang file. (TROU2004 & TartaricAcid)
-#### 1.12.2 --
+#### 1.12.2
 Fixed daki items not rendering their flipped state.
 
 
