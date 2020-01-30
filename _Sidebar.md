@@ -1,6 +1,7 @@
 # Navigation
 ## General
 * [Home](Home)
+* [Recipes](Recipes)
 * [Guides](Guides)
   * [Adding Your Own Images]([Guide]-Adding-Your-Own-Images)
 * [FAQ](FAQ)
