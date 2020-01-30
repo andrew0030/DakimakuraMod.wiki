@@ -1,4 +1,4 @@
-**Quick Start**
+# Quick Start
 1. Inside the dakimakura-mod directory create a pack directory that will hold all your dakimakura's.
 2. Create a directory for your dakimakura inside the pack directory.
 3. Copy the images for you dakimakura into the folder making sure they are named front.png and back.png or front.jpg and back.jpg.
