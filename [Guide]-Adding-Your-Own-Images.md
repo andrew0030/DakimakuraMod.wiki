@@ -1,7 +1,7 @@
 # Video Verison
 YouTube - Dakimakura Mod
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/o-K8Ttz3TZ0/0.jpg)](https://www.youtube.com/watch?v=o-K8Ttz3TZ0?t=172)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/o-K8Ttz3TZ0/0.jpg)](https://youtu.be/o-K8Ttz3TZ0?t=172)
 
 
 # Quick Start
