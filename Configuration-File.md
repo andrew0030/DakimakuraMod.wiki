@@ -11,7 +11,7 @@ client {
     # Max texture size for dakimakuras.
     # This will be rounded up to the nearest power of 2.
     # Will be capped at the GPUs max texture size. [range: 32 ~ 8192, default: 1024]
-    I:textureMaxSize=2048
+    I:textureMaxSize=1024
 }
 
 
