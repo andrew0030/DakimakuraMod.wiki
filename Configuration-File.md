@@ -20,7 +20,7 @@ loot {
     B:addUnlockToLootChests=false
 
     # Percentage chance of mobs dropping a dakimakura design. 0 disables mob drops. [range: 0.0 ~ 100.0, default: 1.0]
-    S:mobDropChance=100
+    S:mobDropChance=1.0
 
     # Extra bonus percentage chance of mobs dropping a dakimakura design for each level of looting.
     # mobDropChance + (mobDropLootingBonus * lootingLevel) [range: 0.0 ~ 100.0, default: 1.0]
