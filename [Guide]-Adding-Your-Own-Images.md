@@ -36,8 +36,8 @@ A pack-info.json file can be created inside the pack directory to display more i
 }
 ```
 
-```json
 A daki-info.json file can be created inside each dakimakura directory. (all elements are optional)
+```json
 {
 	"name": "Dakimakura Name",
 	"author": "Author Name",
