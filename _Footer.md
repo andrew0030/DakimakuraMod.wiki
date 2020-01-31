@@ -1,1 +1,1 @@
-[CurseForge](https://www.curseforge.com/minecraft/mc-mods/dakimakura-mod)
+[Discord Server](https://discord.gg/5Z3KKvU) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dakimakura-mod) | [Donate (Ko-fi)](https://ko-fi.com/riskyken)
