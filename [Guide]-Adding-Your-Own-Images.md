@@ -13,11 +13,11 @@ YouTube - Dakimakura Mod
 The directory structure should look like this.
 ```
 <minecraft instance>
-	dakimakura-mod
-		<your pack>
-			<your dakimakura>
-				front.png
-				back.png
+  dakimakura-mod
+    <your pack>
+      <your dakimakura>
+        front.png
+        back.png
 ```
 If you are still confused about the formatting check the "Andrew's Vanilla Mobs" pack directory that comes with the mod.
 
@@ -34,23 +34,23 @@ Most image formats will be accepted however image formats without compression li
 A pack-info.json file can be created inside the pack directory to display more information about your pack. (all elements are optional)
 ```json
 {
-	"name":"Pack Name",
-	"author":"Author Name",
-	"credits":["Person 1", "Person 2"],
-	"version":"1.0",
-	"website":"https://github.com/RiskyKen/DakimakuraMod"
+  "name":"Pack Name",
+  "author":"Author Name",
+  "credits":["Person 1", "Person 2"],
+  "version":"1.0",
+  "website":"https://github.com/RiskyKen/DakimakuraMod"
 }
 ```
 
 A daki-info.json file can be created inside each dakimakura directory. (all elements are optional)
 ```json
 {
-	"name": "Dakimakura Name",
-	"author": "Author Name",
-	"image-front": "front.png",
-	"image-back": "back.png",
-	"flavour-text": "This text will show at the bottom of the dakimakura's tool-tip",
-	"smooth":true
+  "name": "Dakimakura Name",
+  "author": "Author Name",
+  "image-front": "front.png",
+  "image-back": "back.png",
+  "flavour-text": "This text will show at the bottom of the dakimakura's tool-tip",
+  "smooth":true
 }
 ```
 name: Name of the Dakimakura. If not added the directory name is used.
